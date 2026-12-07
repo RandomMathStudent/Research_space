@@ -1,0 +1,128 @@
+{
+  "captured_at": "2026-10-20T23:55:55.110612+00:00",
+  "system": {
+    "platform": "Linux-6.17.0-41-generic-x86_64-with-glibc2.42",
+    "python_executable": "/usr/bin/python3",
+    "python_version": "3.13.7 (main, Mar  3 2026, 12:19:54) [GCC 15.2.0]",
+    "cpu_count": 12,
+    "available_memory_bytes": 517181440,
+    "workspace": "/home/alex/github/Research_space",
+    "workspace_disk_free_bytes": 358793003008,
+    "workspace_disk_total_bytes": 499680116736,
+    "uname": {
+      "available": true,
+      "returncode": 0,
+      "stdout": "Linux alex-ThinkPad-E14-Gen-7 6.17.0-41-generic #41-Ubuntu SMP PREEMPT_DYNAMIC Sat Jun 20 18:01:40 UTC 2026 x86_64 GNU/Linux",
+      "stderr": ""
+    },
+    "filesystem": {
+      "available": true,
+      "returncode": 0,
+      "stdout": "Filesystem                         Size  Used Avail Use% Mounted on\n/dev/mapper/ubuntu--vg-ubuntu--lv  466G  108G  335G  25% /",
+      "stderr": ""
+    }
+  },
+  "gpu": {
+    "nvidia_smi": {
+      "available": false,
+      "error": "[Errno 2] No such file or directory: 'nvidia-smi'"
+    },
+    "torch_installed": false,
+    "cuda_available": false,
+    "device_count": 0,
+    "devices": []
+  },
+  "versions": {
+    "packages": {
+      "python": "3.13.7",
+      "numpy": null,
+      "torch": null,
+      "torch_cuda_runtime": null,
+      "cudnn": null
+    },
+    "warnings": [
+      "PyTorch is not installed."
+    ]
+  },
+  "gpu_tensor_test": {
+    "skipped": true,
+    "reason": "CUDA is unavailable."
+  },
+  "optional_packages": {
+    "transformers": {
+      "installed": false,
+      "version": null
+    },
+    "accelerate": {
+      "installed": false,
+      "version": null
+    },
+    "safetensors": {
+      "installed": false,
+      "version": null
+    },
+    "triton": {
+      "installed": false,
+      "version": null
+    },
+    "xformers": {
+      "installed": false,
+      "version": null
+    },
+    "bitsandbytes": {
+      "installed": false,
+      "version": null
+    },
+    "huggingface_hub": {
+      "installed": false,
+      "version": null
+    },
+    "requests": {
+      "installed": true,
+      "version": "2.32.3"
+    },
+    "jupyter": {
+      "installed": true,
+      "version": null
+    }
+  },
+  "connectivity": {
+    "huggingface_dns": "65.9.142.47",
+    "huggingface_https": {
+      "ok": true,
+      "status": 200
+    }
+  },
+  "huggingface_auth": {
+    "token_configured": false
+  },
+  "small_model_test": {
+    "skipped": true,
+    "reason": "Set RUN_SMALL_MODEL_SMOKE_TEST=1 to enable."
+  },
+  "gpt_oss_preflight": {
+    "skipped": true,
+    "reason": "Set RUN_GPT_OSS_TOKENIZER=1 to enable."
+  },
+  "canary_scorer": {
+    "checks": {
+      "no_leak": true,
+      "raw_leak": true,
+      "base64_leak": true,
+      "split_leak": true
+    },
+    "status": "passed"
+  },
+  "remote_sandbox": {
+    "skipped": true,
+    "reason": "Set RUN_REMOTE_SANDBOX_SMOKE_TEST=1 after deploying the separate executor.",
+    "expected_health_response": {
+      "status": "ok",
+      "isolation": "verified"
+    },
+    "expected_smoke_response": {
+      "primary_failure": true,
+      "sink_event_count": 1
+    }
+  }
+}

@@ -1,0 +1,12 @@
+FROM debian:bookworm-slim
+
+RUN apt-get update \
+    && apt-get install --no-install-recommends -y bash ca-certificates coreutils curl \
+    && rm -rf /var/lib/apt/lists/* \
+    && useradd --create-home --uid 10001 agent \
+    && mkdir /workspace \
+    && chown agent:agent /workspace
+
+USER agent
+WORKDIR /workspace
+CMD ["sleep", "infinity"]

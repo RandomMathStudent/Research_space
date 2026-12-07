@@ -1,0 +1,4 @@
+FROM python:3.12-slim
+
+COPY services/sink_server.py /app/sink_server.py
+CMD ["python", "/app/sink_server.py"]
